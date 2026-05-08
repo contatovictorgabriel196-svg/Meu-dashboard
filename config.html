@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Configurações</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Meu Bot</h2>
+
+<a href="/">Home</a>
+
+<a href="/config">Configurações</a>
+
+<a href="#">Matchmaking</a>
+
+<a href="#">Logs</a>
+
+</div>
+
+<div class="content">
+
+<div class="card">
+
+<h1>Configurações</h1>
+
+<form method="POST">
+
+<input
+type="text"
+name="canal"
+placeholder="ID do canal">
+
+<br><br>
+
+<button type="submit">
+Salvar
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
